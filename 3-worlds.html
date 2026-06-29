@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>3 WORLDS LIVE — sovereign + meok + csoai</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui; background: #0a1a2f; color: white; min-height: 100vh; display: grid; grid-template-rows: 60px 1fr; }
+header { background: #0a1a2f; border-bottom: 2px solid #c9a84c; padding: 12px 24px; display: flex; align-items: center; gap: 24px; }
+header h1 { color: #c9a84c; font-size: 20px; font-weight: 800; }
+.worlds { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; padding: 12px; overflow: hidden; min-height: calc(100vh - 60px); }
+.world { background: rgba(255,255,255,0.03); border: 1px solid #c9a84c; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+.world header { background: rgba(201,168,76,0.2); padding: 8px 12px; font-size: 14px; font-weight: 700; }
+.world iframe { flex: 1; border: 0; background: black; min-height: 500px; }
+.world .footer { background: rgba(0,0,0,0.5); padding: 12px; font-size: 12px; color: rgba(255,255,255,0.7); }
+.back { position: fixed; top: 16px; right: 16px; background: rgba(201,168,76,0.2); border: 1px solid #c9a84c; color: #c9a84c; padding: 8px 12px; border-radius: 4px; text-decoration: none; font-size: 12px; z-index: 100; }
+</style>
+</head>
+<body>
+<a class="back" href="index.html">← Back to Demos</a>
+<header>
+  <h1>🐉 3 WORLDS LIVE</h1>
+  <span style="opacity: 0.7;">sovereign + meok + csoai — all visible at once</span>
+</header>
+<div class="worlds">
+  <div class="world">
+    <header>🛡️ SOVEREIGN WORLD (DEFONEOS)</header>
+    <iframe src="https://meok.ai/defoneos" sandbox="allow-scripts allow-same-origin allow-popups"></iframe>
+    <div class="footer">SOV3 OOWM + Cesium 3D globe + UE5 Real World Dome (19,000 sqft, 33 buildings, 22 Arcana, 13m koi pond, 5 vats)</div>
+  </div>
+  <div class="world">
+    <header>🛒 MEOK.AI WORLD (Personal AI)</header>
+    <iframe src="https://www.meok.ai" sandbox="allow-scripts allow-same-origin allow-popups"></iframe>
+    <div class="footer">Next.js 15 + Clerk + Stripe + Vercel Edge · meok.ai (HTTP 200)</div>
+  </div>
+  <div class="world">
+    <header>📜 CSOAI.ORG WORLD (Certification)</header>
+    <iframe src="https://csoai-org.github.io/defoneos-com/" sandbox="allow-scripts allow-same-origin allow-popups"></iframe>
+    <div class="footer">DEFONEOS-SEAL signed credential · 7 compliance frameworks ALL COMPLIANT</div>
+  </div>
+</div>
+</body>
+</html>
